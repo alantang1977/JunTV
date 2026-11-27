@@ -2680,3 +2680,156 @@
 2026-11-25T10:24:26+00:00 INFO    [run=2047d896527f41069fb89d1abc8bd79c phase=statistics event=statistics.finished] 频道统计完成：测试 7208，有效 610
 2026-11-25T10:24:26+00:00 INFO    [run=2047d896527f41069fb89d1abc8bd79c phase=complete event=run.summary] 更新摘要
 2026-11-25T10:24:26+00:00 INFO    [run=2047d896527f41069fb89d1abc8bd79c phase=complete event=run.finished] 更新完成！总耗时：1:00:48
+2026-11-27T09:17:31+00:00 INFO    [event=application.started] IPTV-API 版本: 3.1.0 (构建时间: 2026-10-12 10:24:27)
+2026-11-27T09:17:31+00:00 INFO    [phase=prepare event=network.ipv6.checking] 🛜 正在检查当前网络是否支持IPv6...
+2026-11-27T09:17:31+00:00 WARNING [phase=prepare event=network.ipv6.unsupported] 当前网络不支持IPv6，别担心，IPv6的结果会被保存下来
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=prepare event=run.started] 性能模式: auto → balance，可用资源: 4.0 CPU / 15.61 GB，并发: 测速 8、媒体探测 2、源抓取 8
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=prepare event=channels.catalog_loaded] 频道目录已加载：白名单 0，黑名单 2，台标 21
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=sources.subscribe.summary] 订阅源数量：51，订阅白名单数量：0，停用地址数量：19，有效总数量：50
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.started] 正在进行获取订阅源  0/50
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=sources.epg.summary] EPG源数量：1，EPG白名单数量：0，停用地址数量：0，有效总数量：1
+2026-11-27T09:17:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.started] 正在进行获取EPG源  0/1
+2026-11-27T09:17:32+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求https://live.445569.xyz/live.m3u失败，正在进行第1次重试...
+2026-11-27T09:17:33+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求http://145.239.65.118:20178/all.m3u失败，正在进行第1次重试...
+2026-11-27T09:17:33+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求https://iptv.1989.click/playlist.m3u失败，正在进行第1次重试...
+2026-11-27T09:17:33+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求https://feer-cdn-bp.xpnb.qzz.io/xnkl.txt失败，正在进行第1次重试...
+2026-11-27T09:17:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=epg.source_parsed] EPG 源解析完成：http://e.erw.cc/e.xml.gz，保留节目 0 条
+2026-11-27T09:17:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取EPG源  1/1 (100%)  剩余 0
+2026-11-27T09:17:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=sources.epg.finished] EPG源: ✅ 有效地址数量：1，⛔ 停用地址数量：0
+2026-11-27T09:17:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.finished] 正在进行获取EPG源  1/1  匹配 0 个频道
+2026-11-27T09:17:33+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求https://live.445569.xyz/live.m3u失败，已达到最大重试次数: ClientConnectorDNSError: Cannot connect to host live.445569.xyz:443 ssl:<ssl.SSLContext object at 0x74c19259aa90> [Name or service not known]
+2026-11-27T09:17:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  1/50 (2%)  剩余 49
+2026-11-27T09:17:34+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求https://iptv.1989.click/playlist.m3u失败，已达到最大重试次数: ClientConnectorDNSError: Cannot connect to host iptv.1989.click:443 ssl:<ssl.SSLContext object at 0x74c19259aa90> [Name or service not known]
+2026-11-27T09:17:34+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求http://145.239.65.118:20178/all.m3u失败，已达到最大重试次数: ClientConnectorError: Cannot connect to host 145.239.65.118:20178 ssl:<ssl.SSLContext object at 0x74c19259aa90> [Connect call failed ('145.239.65.118', 20178)]
+2026-11-27T09:17:34+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求https://feer-cdn-bp.xpnb.qzz.io/xnkl.txt失败，已达到最大重试次数: ClientConnectorDNSError: Cannot connect to host feer-cdn-bp.xpnb.qzz.io:443 ssl:<ssl.SSLContext object at 0x74c19259aa90> [Name or service not known]
+2026-11-27T09:17:34+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  6/50 (12%)  剩余 44
+2026-11-27T09:17:35+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  11/50 (22%)  剩余 39
+2026-11-27T09:17:37+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  16/50 (32%)  剩余 34
+2026-11-27T09:17:38+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  21/50 (42%)  剩余 29
+2026-11-27T09:17:39+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  26/50 (52%)  剩余 24
+2026-11-27T09:17:40+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  31/50 (62%)  剩余 19
+2026-11-27T09:17:41+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  36/50 (72%)  剩余 14
+2026-11-27T09:17:42+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  41/50 (82%)  剩余 9
+2026-11-27T09:17:43+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求http://iptv.4666888.xyz/FYTV.m3u失败，正在进行第1次重试...
+2026-11-27T09:17:43+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  46/50 (92%)  剩余 4
+2026-11-27T09:17:46+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=request.retrying] 🔄 请求http://103.236.75.89:588/psy.m3u失败，正在进行第1次重试...
+2026-11-27T09:17:55+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求http://iptv.4666888.xyz/FYTV.m3u失败，已达到最大重试次数: TimeoutError
+2026-11-27T09:17:58+00:00 WARNING [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=source.request_failed] 订阅源请求失败：❌ 请求http://103.236.75.89:588/psy.m3u失败，已达到最大重试次数: TimeoutError
+2026-11-27T09:17:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.updated] 正在进行获取订阅源  50/50 (100%)  剩余 0
+2026-11-27T09:17:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=sources.subscribe.finished] 订阅源: ✅ 有效地址数量：50，⛔ 停用地址数量：0
+2026-11-27T09:17:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=fetch event=progress.finished] 正在进行获取订阅源  50/50  未匹配 10000
+2026-11-27T09:21:45+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=aggregate event=channels.aggregated] 频道数据聚合完成：593 个频道，23983 个接口（IPv4 20151 / IPv6 3832）
+2026-11-27T09:21:46+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=speed_test.planned] 总接口数量: 15351, 需要进行测速的接口数量: 12925
+2026-11-27T09:21:46+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.started] 测速  0/12925
+2026-11-27T09:21:46+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1/12925 (0%)  有效 0  失败 1  广州综合
+2026-11-27T09:22:16+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  27/12925 (0%)  有效 7  失败 20  广州新闻
+2026-11-27T09:22:48+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  59/12925 (0%)  有效 11  失败 48  广州竞赛
+2026-11-27T09:23:19+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  90/12925 (0%)  有效 15  失败 75  南国都市
+2026-11-27T09:23:49+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  128/12925 (0%)  有效 17  失败 111  广东珠江
+2026-11-27T09:24:21+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  198/12925 (1%)  有效 38  失败 160  广东民生
+2026-11-27T09:24:52+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  270/12925 (2%)  有效 49  失败 221  广东体育
+2026-11-27T09:25:22+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  351/12925 (2%)  有效 60  失败 291  汕头经济
+2026-11-27T09:25:52+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  407/12925 (3%)  有效 61  失败 346  金鹰纪实
+2026-11-27T09:26:23+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  464/12925 (3%)  有效 63  失败 401  CCTV-01咪咕
+2026-11-27T09:26:53+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  529/12925 (4%)  有效 71  失败 458  CCTV-02咪咕
+2026-11-27T09:27:24+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  578/12925 (4%)  有效 74  失败 504  CCTV-02咪咕
+2026-11-27T09:27:56+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  628/12925 (4%)  有效 76  失败 552  CCTV-03咪咕
+2026-11-27T09:28:27+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  686/12925 (5%)  有效 82  失败 604  CCTV-04咪咕
+2026-11-27T09:28:57+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  747/12925 (5%)  有效 87  失败 660  CCTV-05咪咕
+2026-11-27T09:29:27+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  800/12925 (6%)  有效 91  失败 709  CCTV-05咪咕
+2026-11-27T09:29:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  860/12925 (6%)  有效 95  失败 765  CCTV-06咪咕
+2026-11-27T09:30:29+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  916/12925 (7%)  有效 101  失败 815  CCTV-07咪咕
+2026-11-27T09:30:59+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  982/12925 (7%)  有效 108  失败 874  CCTV-08咪咕
+2026-11-27T09:31:30+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1039/12925 (8%)  有效 112  失败 927  CCTV-09咪咕
+2026-11-27T09:32:00+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1111/12925 (8%)  有效 116  失败 995  CCTV-10咪咕
+2026-11-27T09:32:30+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1164/12925 (9%)  有效 123  失败 1041  CCTV-10咪咕
+2026-11-27T09:33:00+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1218/12925 (9%)  有效 124  失败 1094  CCTV-11咪咕
+2026-11-27T09:33:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1279/12925 (9%)  有效 130  失败 1149  CCTV-12咪咕
+2026-11-27T09:34:02+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1336/12925 (10%)  有效 138  失败 1198  CCTV-13咪咕
+2026-11-27T09:34:32+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1397/12925 (10%)  有效 146  失败 1251  CCTV-14咪咕
+2026-11-27T09:35:02+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1457/12925 (11%)  有效 151  失败 1306  CCTV-15咪咕
+2026-11-27T09:35:32+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1520/12925 (11%)  有效 156  失败 1364  CCTV-16咪咕
+2026-11-27T09:36:03+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1594/12925 (12%)  有效 166  失败 1428  CCTV4欧洲咪咕
+2026-11-27T09:36:33+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1667/12925 (12%)  有效 170  失败 1497  CCTV-5+咪咕
+2026-11-27T09:37:03+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1775/12925 (13%)  有效 201  失败 1574  江西卫视咪咕
+2026-11-27T09:37:34+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1832/12925 (14%)  有效 205  失败 1627  海南卫视咪咕
+2026-11-27T09:38:04+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1895/12925 (14%)  有效 205  失败 1690  海南卫视咪咕
+2026-11-27T09:38:35+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  1954/12925 (15%)  有效 209  失败 1745  CETV-1
+2026-11-27T09:39:06+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2019/12925 (15%)  有效 214  失败 1805  CETV-2
+2026-11-27T09:39:36+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2088/12925 (16%)  有效 215  失败 1873  CETV-4
+2026-11-27T09:40:06+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2188/12925 (16%)  有效 237  失败 1951  黑龙江卫视
+2026-11-27T09:40:37+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2253/12925 (17%)  有效 246  失败 2007  黑龙江卫视
+2026-11-27T09:41:07+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2325/12925 (17%)  有效 261  失败 2064  重庆卫视
+2026-11-27T09:41:37+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2384/12925 (18%)  有效 270  失败 2114  广西卫视
+2026-11-27T09:42:09+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2452/12925 (18%)  有效 279  失败 2173  河北卫视
+2026-11-27T09:42:39+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2514/12925 (19%)  有效 280  失败 2234  河北卫视
+2026-11-27T09:43:09+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2569/12925 (19%)  有效 282  失败 2287  河南卫视
+2026-11-27T09:43:39+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2630/12925 (20%)  有效 284  失败 2346  河南卫视
+2026-11-27T09:44:09+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2681/12925 (20%)  有效 284  失败 2397  河南卫视
+2026-11-27T09:44:40+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2747/12925 (21%)  有效 290  失败 2457  吉林卫视
+2026-11-27T09:45:10+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2796/12925 (21%)  有效 290  失败 2506  吉林卫视
+2026-11-27T09:45:41+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2864/12925 (22%)  有效 298  失败 2566  内蒙古卫视
+2026-11-27T09:46:11+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  2936/12925 (22%)  有效 308  失败 2628  青海卫视
+2026-11-27T09:46:42+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3003/12925 (23%)  有效 312  失败 2691  山东卫视
+2026-11-27T09:47:13+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3052/12925 (23%)  有效 314  失败 2738  山东卫视
+2026-11-27T09:47:43+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3095/12925 (23%)  有效 314  失败 2781  山东卫视
+2026-11-27T09:48:13+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3145/12925 (24%)  有效 317  失败 2828  山西卫视
+2026-11-27T09:48:43+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3202/12925 (24%)  有效 319  失败 2883  山西卫视
+2026-11-27T09:49:14+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3261/12925 (25%)  有效 320  失败 2941  四川卫视
+2026-11-27T09:49:44+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3322/12925 (25%)  有效 322  失败 3000  四川卫视
+2026-11-27T09:50:15+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3372/12925 (26%)  有效 323  失败 3049  四川卫视
+2026-11-27T09:50:45+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3433/12925 (26%)  有效 326  失败 3107  三沙卫视
+2026-11-27T09:51:15+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3493/12925 (27%)  有效 328  失败 3165  天津卫视
+2026-11-27T09:51:46+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3536/12925 (27%)  有效 329  失败 3207  天津卫视
+2026-11-27T09:52:17+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3571/12925 (27%)  有效 330  失败 3241  天津卫视
+2026-11-27T09:52:47+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3632/12925 (28%)  有效 339  失败 3293  新疆卫视
+2026-11-27T09:53:17+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3690/12925 (28%)  有效 342  失败 3348  新疆卫视
+2026-11-27T09:53:47+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3743/12925 (28%)  有效 348  失败 3395  云南卫视
+2026-11-27T09:54:18+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3856/12925 (29%)  有效 350  失败 3506  凤凰香港
+2026-11-27T09:54:48+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3925/12925 (30%)  有效 351  失败 3574  凤凰卫视
+2026-11-27T09:55:18+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  3982/12925 (30%)  有效 353  失败 3629  凤凰资讯
+2026-11-27T09:55:48+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4071/12925 (31%)  有效 358  失败 3713  民视
+2026-11-27T09:56:18+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4203/12925 (32%)  有效 368  失败 3835  明珠台
+2026-11-27T09:56:48+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4307/12925 (33%)  有效 377  失败 3930  TVBS新闻
+2026-11-27T09:57:19+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4416/12925 (34%)  有效 388  失败 4028  TVB星河
+2026-11-27T09:57:49+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4539/12925 (35%)  有效 391  失败 4148  Hoy 78
+2026-11-27T09:58:20+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4649/12925 (35%)  有效 394  失败 4255  RTHK 31
+2026-11-27T09:58:51+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4767/12925 (36%)  有效 396  失败 4371  TVBS亚洲
+2026-11-27T09:59:21+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  4906/12925 (37%)  有效 421  失败 4485  台视综合台
+2026-11-27T09:59:52+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5064/12925 (39%)  有效 428  失败 4636  纬来电影台
+2026-11-27T10:00:23+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5150/12925 (39%)  有效 437  失败 4713  浙江新闻
+2026-11-27T10:00:53+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5191/12925 (40%)  有效 437  失败 4754  杭州影视
+2026-11-27T10:01:23+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5253/12925 (40%)  有效 439  失败 4814  浙江民生休闲
+2026-11-27T10:01:53+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5298/12925 (40%)  有效 441  失败 4857  缙云综合
+2026-11-27T10:02:24+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5334/12925 (41%)  有效 443  失败 4891  新昌新闻综合
+2026-11-27T10:02:54+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5372/12925 (41%)  有效 443  失败 4929  余姚综合
+2026-11-27T10:03:24+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5421/12925 (41%)  有效 448  失败 4973  北京新闻
+2026-11-27T10:03:54+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5483/12925 (42%)  有效 457  失败 5026  上海新闻综合
+2026-11-27T10:04:25+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5559/12925 (43%)  有效 462  失败 5097  哈哈炫动
+2026-11-27T10:04:55+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5613/12925 (43%)  有效 466  失败 5147  法治天地
+2026-11-27T10:05:26+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5675/12925 (43%)  有效 471  失败 5204  都市剧场
+2026-11-27T10:05:57+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5724/12925 (44%)  有效 475  失败 5249  CHC家庭影院
+2026-11-27T10:06:27+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5784/12925 (44%)  有效 475  失败 5309  CHC动作电影
+2026-11-27T10:06:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5840/12925 (45%)  有效 476  失败 5364  动作电影
+2026-11-27T10:07:28+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5885/12925 (45%)  有效 476  失败 5409  黑莓电影
+2026-11-27T10:07:58+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  5990/12925 (46%)  有效 482  失败 5508  星空卫视
+2026-11-27T10:08:28+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6048/12925 (46%)  有效 489  失败 5559  风云音乐
+2026-11-27T10:08:59+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6108/12925 (47%)  有效 495  失败 5613  第一剧场
+2026-11-27T10:09:30+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6170/12925 (47%)  有效 501  失败 5669  怀旧剧场
+2026-11-27T10:10:00+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6230/12925 (48%)  有效 511  失败 5719  高尔夫网球
+2026-11-27T10:10:30+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6289/12925 (48%)  有效 513  失败 5776  电视指南
+2026-11-27T10:11:01+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6345/12925 (49%)  有效 518  失败 5827  世界地理
+2026-11-27T10:11:31+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6401/12925 (49%)  有效 523  失败 5878  咪咕直播14
+2026-11-27T10:12:04+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6465/12925 (50%)  有效 524  失败 5941  超级体育
+2026-11-27T10:12:35+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6527/12925 (50%)  有效 533  失败 5994  睛彩篮球
+2026-11-27T10:13:06+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6601/12925 (51%)  有效 540  失败 6061  快乐垂钓
+2026-11-27T10:13:36+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6659/12925 (51%)  有效 540  失败 6119  宝宝动画
+2026-11-27T10:14:07+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6720/12925 (51%)  有效 541  失败 6179  金鹰卡通
+2026-11-27T10:14:38+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6762/12925 (52%)  有效 541  失败 6221  金鹰卡通
+2026-11-27T10:15:08+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.updated] 测速  6846/12925 (52%)  有效 552  失败 6294  水浒传
+2026-11-27T10:15:21+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=speed_test.artifacts_written] 测速明细已写入 output/log/speed_test.log，有效结果已写入 output/log/result.log
+2026-11-27T10:15:21+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=speed_test event=progress.finished] 测速  12925/12925  有效 559  失败 6313
+2026-11-27T10:15:22+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=output event=output.written] 结果文件生成完成：更新 3 个文件
+2026-11-27T10:15:23+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=statistics event=statistics.finished] 频道统计完成：测试 6872，有效 559
+2026-11-27T10:15:24+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=complete event=run.summary] 更新摘要
+2026-11-27T10:15:24+00:00 INFO    [run=ab97d49c2cbe449d8c1e16ba6c222df5 phase=complete event=run.finished] 更新完成！总耗时：57:52
