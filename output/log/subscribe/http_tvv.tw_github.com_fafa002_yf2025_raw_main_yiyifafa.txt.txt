@@ -411,12 +411,6 @@ Q群号,1
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 浙江卫视4K,http://go.bkpcp.top/mg/zjws
 湖南卫视4K,http://go.bkpcp.top/mg/hunws
-江苏卫视4K超高清,http://8.138.7.223/tv/jsws4k.php
-广东卫视4K超高清,http://nn.7x9d.cn/91tv1.php?e=gdws4k
-深圳卫视4K超高清,http://nn.7x9d.cn/91tv1.php?e=szws4k
-湖南卫视4K超高清,http://nn.7x9d.cn/91tv1.php?e=hnws4k
-浙江卫视4K超高清,http://nn.7x9d.cn/91tv1.php?e=zjws4k
-东方卫视4K超高清,http://nn.7x9d.cn/91tv1.php?e=dfws4k
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 苏州修复4K,http://106.53.99.30/tv/api.php?id=sztv4k
@@ -447,18 +441,12 @@ AK电影,#genre#
 1990赌侠,https://play.modujx11.com/20241224/mBSx76B4/index.m3u8
 
 极速港台（挂梯）,#genre#,DE=3
-NOW爆谷,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-baogu
-NOW星影,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-xingying
-NOW华剧,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-huaju
-NOW紫金,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-zijin
-CM+,rtmp://pull-mpeg-hs-cny-f5.douyincdn.com/live/xiangjiaoge-cmjia
-
 凤凰中文,https://cc.123.rr.kg/163189/fhzw
 翡翠台,https://cc.123.rr.kg/163189/fct
 无线新闻台,https://cc.123.rr.kg/163189/wxxwt
 无线新闻台,https://cc.123.rr.kg/163189/wxxw
 HOY TV,https://cc.123.rr.kg/163189/hoy
-HCCTV1港澳版,https://cc.123.rr.kg/163189/cctv1
+CCTV1港澳版,https://cc.123.rr.kg/163189/cctv1
 澳视澳门,https://cc.123.rr.kg/163189/asam
 澳视卫星,https://cc.123.rr.kg/163189/as
 澳门体育,https://cc.123.rr.kg/163189/amty
@@ -582,16 +570,24 @@ TVB Plus,https://smt.1678520.xyz/163189/tvbp
 咪咕4K-2(限移动网络),http://r.jdshipin.com/Lqdwf
 
 极速港台2,#genre#,DE=3
-盗源狗si全家 全家下地狱
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+TVB Plus,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/tvbp.flv
+无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+HOY77,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy77.flv
+HOY78,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hoy78.flv
+ViuTV,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu.flv
+ViuTVsix,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/viu6.flv
 
 翡翠台,http://gd.wsd.gd.cn:1698/hls/92/index.m3u8
 翡翠台,http://211.97.63.3:3443/hls/541/index.m3u8
 翡翠台,http://218.13.139.26:9901/tsfile/live/1079_1.m3u8?key=txiptv&playlive=1&authid=0
-无线新闻台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
-凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
-凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
-凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
+
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1
+凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3
+凤凰资讯,https://iptv.raind.fun/fengshows-info.flv?live=1
+凤凰中文,https://iptv.raind.fun/fengshows-chinese.flv?live=1
+凤凰香港,https://iptv.raind.fun/fengshows-hongkong.flv?live=1
 凤凰资讯480p,http://ccav.zone.id/php/fh.php?id=1
 凤凰中文480p,http://ccav.zone.id/php/fh.php?id=2
 凤凰香港480p,http://ccav.zone.id/php/fh.php?id=3
@@ -651,6 +647,96 @@ TVB星河3,http://php.jdshipin.com/TVOD/iptv.php?id=xinghe
 娱乐新闻,http://v2hcdn.jdshipin.com/enew/enew.stream/chunklist_w103.m3u8
 TVBJ1,https://bcovlive-a.akamaihd.net/e360e3f9895c4fae99b133ec8dc20f01/us-west-2/5324042807001/4a3bca5b047b4564b18bb12dfa26ba62/playlist_ssaiM.m3u8
 
+xpt港台,#genre#,
+TVB新闻台,https://hrtv.118138.xyz/hr/VFZC5paw6Ze75Y-w.m3u8
+TVB无线新闻,https://hrtv.118138.xyz/hr/VFZC5peg57q_5paw6Ze7.m3u8
+凤凰中文,https://hrtv.118138.xyz/hr/5Yek5Yew5Lit5paH.m3u8
+凤凰香港,https://hrtv.118138.xyz/hr/5Yek5Yew6aaZ5riv.m3u8
+有线18,https://hrtv.118138.xyz/hr/5pyJ57q_MTg.m3u8
+翡翠台,https://hrtv.118138.xyz/hr/57-h57-g5Y-w.m3u8
+HOY 76,https://hrtv.118138.xyz/hr/SE9ZIDc2.m3u8
+HOY 77,https://hrtv.118138.xyz/hr/SE9ZIDc3.m3u8
+HOY 78,https://hrtv.118138.xyz/hr/SE9ZIDc4.m3u8
+RTHK 32,https://hrtv.118138.xyz/hr/UlRISyAzMg.m3u8
+TVB J2,https://hrtv.118138.xyz/hr/VFZCIEoy.m3u8
+RHK31,https://hrtv.118138.xyz/hr/UkhLMzE.m3u8
+VIUTV,https://hrtv.118138.xyz/hr/VklVVFY.m3u8
+VIUTV6,https://hrtv.118138.xyz/hr/VklVVFY2.m3u8
+明珠台,https://hrtv.118138.xyz/hr/5piO54-g5Y-w.m3u8
+TVB 功夫粤,https://hrtv.118138.xyz/hr/VFZCIOWKn-Wkq-eypA.m3u8
+TVB 华语剧,https://hrtv.118138.xyz/hr/VFZCIOWNjuivreWJpw.m3u8
+TVB 奖门人,https://hrtv.118138.xyz/hr/VFZCIOWllumXqOS6ug.m3u8
+TVB 星河粤,https://hrtv.118138.xyz/hr/VFZCIOaYn-ays-eypA.m3u8
+TVB1,https://hrtv.118138.xyz/hr/VFZCMQ.m3u8
+TVB剧场,https://hrtv.118138.xyz/hr/VFZC5Ymn5Zy6.m3u8
+TVB娱乐新闻,https://hrtv.118138.xyz/hr/VFZC5aix5LmQ5paw6Ze7.m3u8
+TVB少儿,https://hrtv.118138.xyz/hr/VFZC5bCR5YS_.m3u8
+TVB戏曲,https://hrtv.118138.xyz/hr/VFZC5oiP5puy.m3u8
+NOW新闻,https://hrtv.118138.xyz/hr/Tk9X5paw6Ze7.m3u8
+NOW星影粤,https://hrtv.118138.xyz/hr/Tk9X5pif5b2x57Kk.m3u8
+NOW爆谷粤,https://hrtv.118138.xyz/hr/Tk9X54iG6LC357Kk.m3u8
+NOW华剧,https://hrtv.118138.xyz/hr/Tk9X5Y2O5Ymn.m3u8
+TVB亚洲剧集,https://hrtv.118138.xyz/hr/VFZC5Lqa5rSy5Ymn6ZuG.m3u8
+TVB剧集台,https://hrtv.118138.xyz/hr/VFZC5Ymn6ZuG5Y-w.m3u8
+TVB经典台,https://hrtv.118138.xyz/hr/VFZC57uP5YW45Y-w.m3u8
+天映电影,https://hrtv.118138.xyz/hr/5aSp5pig55S15b2x.m3u8
+天映经典,https://hrtv.118138.xyz/hr/5aSp5pig57uP5YW4.m3u8
+民视影剧,https://hrtv.118138.xyz/hr/5rCR6KeG5b2x5Ymn.m3u8
+纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8
+靖天电影,https://hrtv.118138.xyz/hr/6Z2W5aSp55S15b2x.m3u8
+龙华偶像,https://hrtv.118138.xyz/hr/6b6Z5Y2O5YG25YOP.m3u8
+龙华戏剧,https://hrtv.118138.xyz/hr/6b6Z5Y2O5oiP5Ymn.m3u8
+龙华电影,https://hrtv.118138.xyz/hr/6b6Z5Y2O55S15b2x.m3u8
+龙华经典,https://hrtv.118138.xyz/hr/6b6Z5Y2O57uP5YW4.m3u8
+东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8
+中国电影,https://hrtv.118138.xyz/hr/5Lit5Zu955S15b2x.m3u8
+壹电视电影,https://hrtv.118138.xyz/hr/5aO555S16KeG55S15b2x.m3u8
+THRILL,https://hrtv.118138.xyz/hr/VEhSSUxM.m3u8
+TVBS,https://hrtv.118138.xyz/hr/VFZCUw.m3u8
+TVBS新闻,https://hrtv.118138.xyz/hr/VFZCU-aWsOmXuw.m3u8
+TVBS欢乐,https://hrtv.118138.xyz/hr/VFZCU-asouS5kA.m3u8
+TVBS精彩,https://hrtv.118138.xyz/hr/VFZCU-eyvuW9qQ.m3u8
+KMTV,https://hrtv.118138.xyz/hr/S01UVg.m3u8
+Mnews,https://hrtv.118138.xyz/hr/TW5ld3M.m3u8
+三立iNEWS,https://hrtv.118138.xyz/hr/5LiJ56uLaU5FV1M.m3u8
+三立新闻,https://hrtv.118138.xyz/hr/5LiJ56uL5paw6Ze7.m3u8
+三立综合,https://hrtv.118138.xyz/hr/5LiJ56uL57u85ZCI.m3u8
+东森新闻,https://hrtv.118138.xyz/hr/5Lic5qOu5paw6Ze7.m3u8
+东森综合,https://hrtv.118138.xyz/hr/5Lic5qOu57u85ZCI.m3u8
+中天娱乐,https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
+中天新闻,https://hrtv.118138.xyz/hr/5Lit5aSp5paw6Ze7.m3u8
+中视,https://hrtv.118138.xyz/hr/5Lit6KeG.m3u8
+中视新闻,https://hrtv.118138.xyz/hr/5Lit6KeG5paw6Ze7.m3u8
+八大娱乐,https://hrtv.118138.xyz/hr/5YWr5aSn5aix5LmQ.m3u8
+八大综合,https://hrtv.118138.xyz/hr/5YWr5aSn57u85ZCI.m3u8
+公视,https://hrtv.118138.xyz/hr/5YWs6KeG.m3u8
+华视,https://hrtv.118138.xyz/hr/5Y2O6KeG.m3u8
+华视新闻,https://hrtv.118138.xyz/hr/5Y2O6KeG5paw6Ze7.m3u8
+台视,https://hrtv.118138.xyz/hr/5Y-w6KeG.m3u8
+台视财经,https://hrtv.118138.xyz/hr/5Y-w6KeG6LSi57uP.m3u8
+国家地理,https://hrtv.118138.xyz/hr/5Zu95a625Zyw55CG.m3u8
+寰宇新闻,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze7.m3u8
+寰宇新闻台湾,https://hrtv.118138.xyz/hr/5a-w5a6H5paw6Ze75Y-w5rm-.m3u8
+年代新闻,https://hrtv.118138.xyz/hr/5bm05Luj5paw6Ze7.m3u8
+民视,https://hrtv.118138.xyz/hr/5rCR6KeG.m3u8
+民视台湾,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
+民视新闻,https://hrtv.118138.xyz/hr/5rCR6KeG5paw6Ze7.m3u8
+民视旅游,https://hrtv.118138.xyz/hr/5rCR6KeG5peF5ri4.m3u8
+民视第一台,https://hrtv.118138.xyz/hr/5rCR6KeG56ys5LiA5Y-w.m3u8
+民视综艺,https://hrtv.118138.xyz/hr/5rCR6KeG57u86Im6.m3u8
+猪哥亮歌厅秀,https://hrtv.118138.xyz/hr/54yq5ZOl5Lqu5q2M5Y6F56eA.m3u8
+美食星球,https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
+靖天国际,https://hrtv.118138.xyz/hr/6Z2W5aSp5Zu96ZmF.m3u8
+靖天娱乐,https://hrtv.118138.xyz/hr/6Z2W5aSp5aix5LmQ.m3u8
+靖天综合,https://hrtv.118138.xyz/hr/6Z2W5aSp57u85ZCI.m3u8
+靖天资讯,https://hrtv.118138.xyz/hr/6Z2W5aSp6LWE6K6v.m3u8
+龙华 iE,https://hrtv.118138.xyz/hr/6b6Z5Y2OIGlF.m3u8
+龙华卡通,https://hrtv.118138.xyz/hr/6b6Z5Y2O5Y2h6YCa.m3u8
+龙华日韩,https://hrtv.118138.xyz/hr/6b6Z5Y2O5pel6Z-p.m3u8
+龙祥时代,https://hrtv.118138.xyz/hr/6b6Z56Wl5pe25Luj.m3u8
+
 四季台湾,#genre#,DE=3
 三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
 中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
@@ -666,14 +752,6 @@ LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
 
 台视新闻,https://live.wcetv.com/hls/m3u8/ttvnews.m3u8
 原视,https://hc9lby9bzw8zcar.wcetv.com/hls/titv.m3u8
-民视新闻,http://211.72.174.95:8117/0.ts
-中视,http://211.72.174.95:8113/0.ts
-华视,http://211.72.174.95:8114/0.ts
-公视,http://211.72.174.95:8116/0.ts
-民视,http://211.72.174.95:8115/0.ts
-台视,http://211.72.174.95:8112/0.ts
-东森新闻,http://211.72.174.95:8138/0.ts
-
 中视经典,http://167.88.62.43:64008/0.ts
 中视箐采,http://167.88.62.43:64009/0.ts
 美食星球,http://167.88.62.43:64017/0.ts
@@ -1125,45 +1203,24 @@ NewKID4,https://stream.ads.ottera.tv/playlist.m3u8?network_id=872
 韩国音乐,http://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 RNA,http://5ddfc48289114.streamlock.net/CHsoom/LIVE/playist.m3u8
 
-抖音直播,#genre#,DE=3
-水水家猪蹄,https://cdn.ttvb.eu.org/douyin/ssjzt777
-格格睡醒了,https://cdn.ttvb.eu.org/douyin/42347122605
-格格睡不醒,https://cdn.ttvb.eu.org/douyin/41753242146
-十四小天使,https://cdn.ttvb.eu.org/douyin/50055338591
-小糯米,https://cdn.ttvb.eu.org/douyin/84904405660
-晓晓,https://cdn.ttvb.eu.org/douyin/147258247158d
-朱朱,https://cdn.ttvb.eu.org/douyin/36914825720a
-广东好女人,https://cdn.ttvb.eu.org/douyin/69766729938
-Lumina,https://cdn.ttvb.eu.org/douyin/86292842871
-The,https://cdn.ttvb.eu.org/douyin/91425370684
-大燕儿,https://cdn.ttvb.eu.org/douyin/74005228754
-央视网,http://cfss.cc/cdn/dy/cctv.com.flv
-小央视频,http://cfss.cc/cdn/dy/cctv_video.flv
-CCTV4,http://cfss.cc/cdn/dy/CCTV4...flv
-央视网快看,http://cfss.cc/cdn/dy/kuaikancctv.flv
-CCTV远方的家,http://cfss.cc/cdn/dy/44931143492.flv
-央视三农,http://cfss.cc/cdn/dy/letus17.flv
-电影频道央影传媒,http://cfss.cc/cdn/dy/cctv6media..flv
-粤TV-广东台荔枝网,http://cfss.cc/cdn/dy/ZK8763.flv
-DV现场,http://cfss.cc/cdn/dy/gdtvdvxc.flv
-珠江频道,http://cfss.cc/cdn/dy/gdtvzjpd.flv
-央视网新闻,http://cfss.cc/cdn/dy/1606137427.flv
-每日经济新闻,http://cfss.cc/cdn/dy/nbdnews.flv
-中国交通广播,http://cfss.cc/cdn/dy/CMG_ZGJTGB.flv
-极目新闻,http://cfss.cc/cdn/dy/ctdsbdy.flv
-延边新闻,http://cfss.cc/cdn/dy/YBnews.flv
-育见新闻,http://cfss.cc/cdn/dy/CETVxinwen.flv
-维度新闻,http://cfss.cc/cdn/dy/975107749.flv
-深圳新闻网,http://cfss.cc/cdn/dy/1057124186.flv
-特区新闻广场,http://cfss.cc/cdn/dy/tqxwgc.flv
-环球时报,http://cfss.cc/cdn/dy/HuanQiuShiBao.flv
-第一财团,http://cfss.cc/cdn/dy/Diyicaituan.flv
-央视网财经,http://cfss.cc/cdn/dy/nuanxinnengl.flv
-央视财经,http://cfss.cc/cdn/dy/yscjxmt.flv
-财联社,http://cfss.cc/cdn/dy/clscccaijing.flv
-小强热线浙江教科,http://cfss.cc/cdn/dy/ZTV4.flv
+广东荔枝网,#genre#
+广东珠江,https://iptv.raind.fun/proxy/gdtv-44.m3u8
+广东体育,https://iptv.raind.fun/proxy/gdtv-47.m3u8
+广东卫视,https://iptv.raind.fun/proxy/gdtv-43.m3u8
+广东新闻,https://iptv.raind.fun/proxy/gdtv-45.m3u8
+广东民生,https://iptv.raind.fun/proxy/gdtv-48.m3u8
+广东影视,https://iptv.raind.fun/proxy/gdtv-53.m3u8
+广东少儿,https://iptv.raind.fun/proxy/gdtv-54.m3u8
+嘉佳卡通,https://iptv.raind.fun/proxy/gdtv-66.m3u8
+岭南戏曲,https://iptv.raind.fun/proxy/gdtv-15.m3u8
+广东4K超高清,https://iptv.raind.fun/proxy/gdtv-16.m3u8
+广东4K超高清,https://iptv.raind.fun/proxy/gdtv-74.m3u8
+广东纪录片,https://iptv.raind.fun/proxy/gdtv-94.m3u8
+广东健康,https://iptv.raind.fun/proxy/gdtv-99.m3u8
+广东台经典剧,https://iptv.raind.fun/proxy/gdtv-100.m3u8
+大湾区卫视（海外版）,https://iptv.raind.fun/proxy/gdtv-46.m3u8
+大湾区卫视,https://iptv.raind.fun/proxy/gdtv-51.m3u8
 
-广东荔枝网,#genre#,DE=3
 广东影视,http://k.061899.xyz/k.php?id=gdys
 广东珠江,http://k.061899.xyz/k.php?id=gdzj
 广东民生,http://k.061899.xyz/k.php?id=gdms
